@@ -1,0 +1,225 @@
+## Particles
+
+PlayerParticles allows you to display particles by specifying three components. These three components are effects, styles, and data. There is a fourth component called the ID which is a unique number to identify a particle. 
+
+## Effects
+
+The effect component is used to determine what the particles will look like. These are the actual Minecraft particle effects that you see throughout the world. 
+
+Not all effects are created equal. Some effects support applying data, such as a color or block/item material. Additionally, some effects can have their momentum influenced by certain styles. This is important for some styles to appear correctly. All this information can be found in the table below.
+
+<details>
+  <summary>Available Effects</summary>
+
+| Effect Name | Data | Directional | MC Version |
+| --- | --- | --- | --- |
+| ambient_entity_effect | Color | No | 1.9+ |
+| angry_villager | None | No | 1.9+ |
+| barrier | None | No | 1.9+ |
+| block | Block Material | No | 1.9+ |
+| bubble | None | Yes | 1.9+ |
+| bubble_column_up | None | Yes | 1.13+ |
+| bubble_pop | None | Yes | 1.13+ |
+| campfire_cozy_smoke | None | Yes | 1.14+ |
+| campfire_signal_smoke | None | Yes | 1.14+ |
+| cloud | None | Yes | 1.9+ |
+| composter | None | No | 1.14+ |
+| crit | None | Yes | 1.9+ |
+| current_down | None | No | 1.13+ |
+| damage_indicator | None | Yes | 1.9+ |
+| dolphin | None | No | 1.13+ |
+| dragon_breath | None | Yes | 1.9+ |
+| dripping_honey | None | No | 1.15+ |
+| dripping_lava | None | No | 1.9+ |
+| dripping_water | None | No | 1.9+ |
+| dust | Color | No | 1.9+ |
+| elder_guardian | None | No | 1.9+ (disabled by default) |
+| enchant | None | Yes | 1.9+ |
+| enchanted_hit | None | Yes | 1.9+ |
+| end_rod | None | Yes | 1.9+ |
+| entity_effect | Color | No | 1.9+ |
+| explosion | None | No | 1.9+ |
+| explosion_emitter | None | No | 1.9+ |
+| falling_dust | Block Material | No | 1.10+ |
+| falling_honey | None | No | 1.15+ |
+| falling_lava | None | No | 1.9+ |
+| falling_nectar | None | No | 1.15+ |
+| falling_water | None | No | 1.9+ |
+| firework | None | Yes | 1.9+ |
+| fishing | None | Yes | 1.9+ |
+| flame | None | Yes | 1.9+ |
+| flash | None | No | 1.14+ (disabled by default) |
+| footstep | None | No | 1.9-1.12 |
+| happy_villager | None | No | 1.9+ |
+| heart | None | No | 1.9+ |
+| instant_effect | None | No | 1.9+ |
+| item | Item Material | No | 1.9+ |
+| item_slime | None | No | 1.9+ |
+| item_snowball | None | No | 1.9+ |
+| landing_honey | None | No | 1.15+ |
+| landing_lava | None | No | 1.9+ |
+| large_smoke | None | Yes | 1.9+ |
+| lava | None | No | 1.9+ |
+| mycelium | None | No | 1.9+ |
+| nautilus | None | Yes | 1.13+ |
+| note | Note Color | No | 1.9+ |
+| poof | None | Yes | 1.9+ |
+| portal | None | Yes | 1.9+ |
+| large_smoke | None | Yes | 1.9+ |
+| rain | None | No | 1.9+ |
+| smoke | None | Yes | 1.9+ |
+| sneeze | None | Yes | 1.14+ |
+| spell | None | No | 1.9+ |
+| spit | None | Yes | 1.11+ |
+| splash | None | No | 1.9+ |
+| squid_ink | None | Yes | 1.13+ |
+| sweep_attack | None | No | 1.9+ |
+| totem_of_undying | None | Yes | 1.11+ |
+| underwater | None | No | 1.9+ |
+| witch | None | No | 1.9+ |
+
+</details>
+
+## Styles
+
+The style component is used to determine what shape the particles will spawn in. Some styles may spawn particles with momentum applied to them. If an effect is used that is not directional, these styles may not look correct. Styles that are marked as event-based mean that they spawn based on some sort of in-game event, you should be able to guess what the events are. Lastly, most styles are able to be used in fixed effects, but not all can be due to restraints. 
+
+<details>
+  <summary>Available Styles</summary>
+
+| Style Name | Event-Based | Fixable | Momentum |
+| --- | --- | --- | --- |
+| arrows | Yes | No | No |
+| batman | No | Yes | No |
+| beam | No | Yes | No |
+| blockbreak | Yes | No | Yes |
+| blockplace | Yes | No | Yes |
+| celebration | No | Yes | No |
+| chains | No | Yes | No |
+| companion | No | Yes | No |
+| cube | No | Yes | No |
+| feet | No | Yes | No |
+| halo | No | Yes | No |
+| hurt | Yes | No | No |
+| invocation | No | Yes | No |
+| move | Yes | No | No |
+| normal | No | Yes | No |
+| orbit | No | Yes | No |
+| overhead | No | Yes | No |
+| point | No | Yes | No |
+| popper | No | Yes | No |
+| pulse | No | Yes | Yes |
+| quadhelix | No | Yes | No |
+| rings | No | Yes | No |
+| sphere | No | Yes | No |
+| spin | No | Yes | No |
+| spiral | No | Yes | No |
+| swords | No | Yes | No |
+| thick | No | Yes | No |
+| twins | No | Yes | No |
+| vortex | No | Yes | No |
+| whirl | No | Yes | Yes |
+| whirlwind | No | Yes | Yes |
+| wings | No | No | No |
+
+</details>
+
+## Data
+
+The final component of data is used to modify the appearance of the effects. Not all effects are able to accept data, so this component can be omitted in this case. There are four types of data: color, note color, block material, and item material. Information about each of these can be found below.
+
+#### Color Data
+
+As the name implies, this data type changes the color of the effect. There are three different formats that can be used: rgb, hex, and color name. Below are each of the formats with an example to make the color light blue. 
+
+##### RGB
+
+Consists of red, green, and blue values.
+
+Format: `r g b`
+Example: `173 216 230`
+
+##### Hex Code
+
+Consists of red, green, and blue values in hexadecimal notation.
+
+Format: `#xxxxxx`
+Example: `#add8e6`
+
+##### Color Name
+
+Consists of a defined color name.
+
+Format: `color_name`
+Example: `light_blue`
+
+<details>
+  <summary>Available Colors</summary>
+
+| Color Name | RGB Value | Hex Value |
+| --- | --- | --- |
+| red | 255 0 0 | #ff0000 |
+| orange | 255 140 0 | #ff8c00 |
+| yellow | 255 255 0 | #ffff00 |
+| lime | 50 205 50 | #32cd32 |
+| green | 0 128 0 | #008000 |
+| blue | 0 0 255 | #0000ff |
+| cyan | 0 139 139 | #008b8b |
+| light_blue | 173 216 230 | #add8e6 |
+| purple | 138 43 226 | #8a2be2 |
+| magenta | 202 31 123 | #ca1f7b |
+| pink | 255 182 193 | #ffb6c1 |
+| brown | 139 69 19 | #8b4513 |
+| black | 0 0 0 | #000000 |
+| gray | 128 128 128 | #808080 |
+| light_gray | 192 192 192 | #c0c0c0 |
+| white | 255 255 255 | #ffffff |
+| rainbow | N/A | N/A |
+| random | N/A | N/A |
+
+</details>
+
+#### Note Color Data
+
+The note color is defined by a single number between 0 and 24. Each number represents a different color, some being only slightly different. A table of what colors each number are can be found below.
+
+Note: In versions of Minecraft lower than 1.14, the note color calculations were broken which made about half the colors appear as gray. 
+
+<details>
+  <summary>Available Note Colors</summary>
+
+| Note # | Approximate Color |
+| --- | --- |
+| 0 | lime |
+| 1 | lime |
+| 2 | yellow |
+| 3 | orange |
+| 4 | orange |
+| 5 | red |
+| 6 | red |
+| 7 | red |
+| 8 | magenta |
+| 9 | magenta |
+| 10 | purple |
+| 11 | purple |
+| 12 | purple |
+| 13 | blue |
+| 14 | blue |
+| 15 | blue |
+| 16 | blue |
+| 17 | cyan |
+| 18 | cyan |
+| 19 | lime |
+| 20 | lime |
+| 21 | lime |
+| 22 | lime |
+| 23 | lime |
+| 24 | lime |
+| rainbow | N/A |
+| random | N/A |
+
+</details>
+
+#### Item/Block Material Data
+
+Item/Block material data is the material name of either an item or a block, depending on which type is required. An example of a block would be `diamond_block` and an item example would be `golden_apple`.
