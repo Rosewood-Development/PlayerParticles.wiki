@@ -1,3 +1,4 @@
+# Wiki
 [Home](https://github.com/Esophose/PlayerParticles/wiki)
 
 ## General
