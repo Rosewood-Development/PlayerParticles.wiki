@@ -114,7 +114,7 @@ The style component is used to determine what shape the particles will spawn in.
 | sphere | No | Yes | No |
 | spin | No | Yes | No |
 | spiral | No | Yes | No |
-| swords | No | Yes | No |
+| swords | Yes | No | No |
 | thick | No | Yes | No |
 | twins | No | Yes | No |
 | vortex | No | Yes | No |
