@@ -13,6 +13,6 @@ You can acquire a copy of the plugin jar file through any of these three resourc
 * [Songoda Marketplace](https://songoda.com/marketplace/product/32)
 * [Dev Bukkit](https://dev.bukkit.org/projects/playerparticles)
 
-Additionally, you can also compile the plugin yourself. More information can be found in the project README.md.
+Alternatively, you can compile the plugin yourself. More information can be found in the project README.md.
 
 To install the plugin, simply put it in your server's `/plugins` folder. There are no dependencies required. After starting your server with the plugin installed, a plugin folder will be created at `/plugins/PlayerParticles` that contains all the configuration and data for the plugin.
