@@ -9,13 +9,13 @@
 * [Override Command](https://github.com/Esophose/PlayerParticles/wiki/Override-Command)
 
 ## Player Particles
-* [Creating/Managing]()
+* [Creating/Managing](https://github.com/Esophose/PlayerParticles/wiki/Player-Particle-Creating%2FManaging)
 * [Particle Groups](https://github.com/Esophose/PlayerParticles/wiki/Particle-Groups)
 * [Preset Groups](https://github.com/Esophose/PlayerParticles/wiki/Preset-Groups)
 * [GUI Details](https://github.com/Esophose/PlayerParticles/wiki/GUI-Details)
 
 ## Fixed Particles
-* [Creating/Managing]()
+* [Creating/Managing](https://github.com/Esophose/PlayerParticles/wiki/Fixed-Effect-Creating%2FManaging)
 * [Misc](https://github.com/Esophose/PlayerParticles/wiki/Misc)
 
 ## API Usage
