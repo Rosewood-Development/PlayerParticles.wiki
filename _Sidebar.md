@@ -19,7 +19,7 @@
 * [Misc](https://github.com/Esophose/PlayerParticles/wiki/Fixed-Effect-Misc)
 
 ## API Usage
-* [Getting Started](https://github.com/Esophose/PlayerParticles/wiki/Getting-Started)
-* [Objects](https://github.com/Esophose/PlayerParticles/wiki/Objects)
+* [Getting Started](https://github.com/Esophose/PlayerParticles/wiki/API-Getting-Started)
+* [Objects](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
 * [API Methods](https://github.com/Esophose/PlayerParticles/wiki/API-Methods)
-* [Custom Styles](https://github.com/Esophose/PlayerParticles/wiki/Custom-Styles)
+* [Custom Styles](https://github.com/Esophose/PlayerParticles/wiki/API-Custom-Styles)
