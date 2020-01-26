@@ -16,7 +16,7 @@
 
 ## Fixed Particles
 * [Creating/Managing](https://github.com/Esophose/PlayerParticles/wiki/Fixed-Effect-Creating%2FManaging)
-* [Misc](https://github.com/Esophose/PlayerParticles/wiki/Misc)
+* [Misc](https://github.com/Esophose/PlayerParticles/wiki/Fixed-Effect-Misc)
 
 ## API Usage
 * [Getting Started](https://github.com/Esophose/PlayerParticles/wiki/Getting-Started)
