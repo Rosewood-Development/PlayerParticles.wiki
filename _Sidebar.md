@@ -11,6 +11,7 @@
 ## Player Particles
 * [Creating/Managing]()
 * [Particle Groups]()
+* [Preset Groups]()
 * [GUI Details]()
 
 ## Fixed Particles
