@@ -39,6 +39,31 @@ dependencies {
 </dependencies>
 ```
 
+## Getting an API instance
+In order to use the API, you must first acquire an API instance. An example plugin class that does this can be found below.
+
+```java
+import dev.esophose.playerparticles.api.PlayerParticlesAPI;
+import org.bukkit.Bukkit;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class Example extends JavaPlugin {
+    private PlayerParticlesAPI ppAPI;
+
+    @Override
+    public void onEnable() {
+        if (Bukkit.isPluginEnabled("PlayerParticles")) {
+            this.ppAPI = PlayerParticlesAPI.getInstance();
+        }
+
+        // When you want to access the API, check if the instance is null
+        if (this.ppAPI != null) {
+            // Do stuff with the API here
+        }
+    }
+}
+```
+
 ## Usage
 For details on how to use the API, the following pages are available:
 * [Objects](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
