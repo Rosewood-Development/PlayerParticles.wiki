@@ -64,6 +64,9 @@ public class Example extends JavaPlugin {
 }
 ```
 
+## Depend/Softdepend
+You will need to add `softdepend: [PlayerParticles]` or `depend: [PlayerParticles]` to your plugin.yml depending on if your plugin requires PlayerParticles to be installed or not.
+
 ## Usage
 For details on how to use the API, the following pages are available:
 * [Objects](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
