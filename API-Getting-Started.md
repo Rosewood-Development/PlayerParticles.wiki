@@ -32,7 +32,7 @@ dependencies {
 
 <dependencies>
     <dependency>
-        <groupId>dev.esophse</groupId>
+        <groupId>dev.esophose</groupId>
         <artifactId>playerparticles</artifactId>
         <version>$VERSION$</version>
     </dependency>
