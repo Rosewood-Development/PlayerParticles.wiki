@@ -4,9 +4,9 @@ The permissions for PlayerParticles revolve around players having access to indi
 ## Permissions Nodes
 | Permission Node | Description | Suggested User Level |
 | --- | --- | --- |
-| playerparticles.effect.<name> | Grants permission to use an effect. Negative permissions are supported. A list of available effects can be found [here](https://github.com/Esophose/PlayerParticles/wiki/Particle-Details#effects). | Any |
+| playerparticles.effect.\<name> | Grants permission to use an effect. Negative permissions are supported. A list of available effects can be found [here](https://github.com/Esophose/PlayerParticles/wiki/Particle-Details#effects). | Any |
 | playerparticles.effect.* | Grants permission to use all effects. | Any |
-| playerparticles.style.<name> | Grants permission to use a style. Negative permissions are supported. A list of available styles can be found [here](https://github.com/Esophose/PlayerParticles/wiki/Particle-Details#effects). | Any |
+| playerparticles.style.\<name> | Grants permission to use a style. Negative permissions are supported. A list of available styles can be found [here](https://github.com/Esophose/PlayerParticles/wiki/Particle-Details#effects). | Any |
 | playerparticles.style.* | Grants permission to use all styles. | Any |
 | playerparticles.fixed | Grants permission to use fixed effects with `/pp fixed`. | Trusted users |
 | playerparticles.fixed.clear | Grants permission to use `/pp fixed clear`. | Admins |
