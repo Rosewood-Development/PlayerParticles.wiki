@@ -65,7 +65,6 @@ Not all effects are created equal. Some effects support applying data, such as a
 | note | Note Color | No | 1.9+ |
 | poof | None | Yes | 1.9+ |
 | portal | None | Yes | 1.9+ |
-| large_smoke | None | Yes | 1.9+ |
 | rain | None | No | 1.9+ |
 | smoke | None | Yes | 1.9+ |
 | sneeze | None | Yes | 1.14+ |
