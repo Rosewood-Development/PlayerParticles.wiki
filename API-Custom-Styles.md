@@ -68,13 +68,18 @@ If you want users to be able to change the name of the style, you can pass the c
 
 ## Registering the style
 ```java
-public void ExamplePlugin extends JavaPlugin {
+public void ExamplePlugin extends JavaPlugin implements Listener {
     private static final ParticleStyle EXAMPLE_STYLE = new ExampleParticleStyle();
 
     @Override
     public void onEnable() {
-        PlayerParticlesAPI.getInstance().registerParticleStyle(EXAMPLE_STYLE);
+        Bukkit.getPluginManager().registerEvents(this, this);
+    }
+
+    @EventHandler
+    public void onParticleStyleRegistration(ParticleStyleRegistrationEvent event) {
+        event.registerStyle(EXAMPLE_STYLE);
     }
 }
 ```
-If you need to reference the custom style later, store an instance of it in a variable. There is no need to ever create more than one instance. If you don't want the style to run on the normal update loop, you can register it with `PlayerParticlesAPI#registerEventParticleStyle(ParticleStyle)`. If you do this, you will need to spawn the particles manually. This is only recommended if you are going to be spawning particles based on an event in the world, such as a player teleporting. If you use an event, make sure to register it yourself, the API will not do it for you. An example of how to make an event-based style can be found [here](https://github.com/Esophose/PlayerParticles/blob/master/src/main/java/dev/esophose/playerparticles/styles/ParticleStyleMove.java).
+If you need to reference the custom style later, store an instance of it in a variable. There is no need to ever create more than one instance. If you don't want the style to run on the normal update loop, you can register it with `ParticleStyleRegistrationEvent#registerEventStyle(ParticleStyle)`. If you do this, you will need to spawn the particles manually. This is only recommended if you are going to be spawning particles based on an event in the world, such as a player teleporting. If you use an event, make sure to register it yourself, the API will not do it for you. An example of how to make an event-based style can be found [here](https://github.com/Esophose/PlayerParticles/blob/master/src/main/java/dev/esophose/playerparticles/styles/ParticleStyleMove.java).
