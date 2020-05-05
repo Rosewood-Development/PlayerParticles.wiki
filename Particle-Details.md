@@ -13,69 +13,69 @@ Not all effects are created equal. Some effects support applying data, such as a
 
 | Effect Name | Data | Directional | MC Version |
 | --- | --- | --- | --- |
-| ambient_entity_effect | Color | No | 1.9+ |
-| angry_villager | None | No | 1.9+ |
-| barrier | None | No | 1.9+ |
-| block | Block Material | No | 1.9+ |
-| bubble | None | Yes | 1.9+ |
+| ambient_entity_effect | Color | No | 1.7+ |
+| angry_villager | None | No | 1.7+ |
+| barrier | None | No | 1.8+ |
+| block | Block Material | No | 1.7+ |
+| bubble | None | Yes | 1.7+ |
 | bubble_column_up | None | Yes | 1.13+ |
 | bubble_pop | None | Yes | 1.13+ |
 | campfire_cozy_smoke | None | Yes | 1.14+ |
 | campfire_signal_smoke | None | Yes | 1.14+ |
-| cloud | None | Yes | 1.9+ |
+| cloud | None | Yes | 1.7+ |
 | composter | None | No | 1.14+ |
-| crit | None | Yes | 1.9+ |
+| crit | None | Yes | 1.7+ |
 | current_down | None | No | 1.13+ |
 | damage_indicator | None | Yes | 1.9+ |
 | dolphin | None | No | 1.13+ |
 | dragon_breath | None | Yes | 1.9+ |
 | dripping_honey | None | No | 1.15+ |
-| dripping_lava | None | No | 1.9+ |
-| dripping_water | None | No | 1.9+ |
-| dust | Color | No | 1.9+ |
-| elder_guardian | None | No | 1.9+ (disabled by default) |
-| enchant | None | Yes | 1.9+ |
-| enchanted_hit | None | Yes | 1.9+ |
+| dripping_lava | None | No | 1.7+ |
+| dripping_water | None | No | 1.7+ |
+| dust | Color | No | 1.7+ |
+| elder_guardian | None | No | 1.8+ (disabled by default) |
+| enchant | None | Yes | 1.7+ |
+| enchanted_hit | None | Yes | 1.7+ |
 | end_rod | None | Yes | 1.9+ |
-| entity_effect | Color | No | 1.9+ |
-| explosion | None | No | 1.9+ |
-| explosion_emitter | None | No | 1.9+ |
+| entity_effect | Color | No | 1.7+ |
+| explosion | None | No | 1.7+ |
+| explosion_emitter | None | No | 1.7+ |
 | falling_dust | Block Material | No | 1.10+ |
 | falling_honey | None | No | 1.15+ |
-| falling_lava | None | No | 1.9+ |
+| falling_lava | None | No | 1.7+ |
 | falling_nectar | None | No | 1.15+ |
-| falling_water | None | No | 1.9+ |
-| firework | None | Yes | 1.9+ |
-| fishing | None | Yes | 1.9+ |
-| flame | None | Yes | 1.9+ |
+| falling_water | None | No | 1.7+ |
+| firework | None | Yes | 1.7+ |
+| fishing | None | Yes | 1.7+ |
+| flame | None | Yes | 1.7+ |
 | flash | None | No | 1.14+ (disabled by default) |
-| footstep | None | No | 1.9-1.12 |
-| happy_villager | None | No | 1.9+ |
-| heart | None | No | 1.9+ |
-| instant_effect | None | No | 1.9+ |
-| item | Item Material | No | 1.9+ |
-| item_slime | None | No | 1.9+ |
-| item_snowball | None | No | 1.9+ |
+| footstep | None | No | 1.7-1.12 |
+| happy_villager | None | No | 1.7+ |
+| heart | None | No | 1.7+ |
+| instant_effect | None | No | 1.7+ |
+| item | Item Material | No | 1.7+ |
+| item_slime | None | No | 1.7+ |
+| item_snowball | None | No | 1.7+ |
 | landing_honey | None | No | 1.15+ |
-| landing_lava | None | No | 1.9+ |
-| large_smoke | None | Yes | 1.9+ |
-| lava | None | No | 1.9+ |
-| mycelium | None | No | 1.9+ |
+| landing_lava | None | No | 1.7+ |
+| large_smoke | None | Yes | 1.7+ |
+| lava | None | No | 1.7+ |
+| mycelium | None | No | 1.7+ |
 | nautilus | None | Yes | 1.13+ |
 | note | Note Color | No | 1.9+ |
-| poof | None | Yes | 1.9+ |
+| poof | None | Yes | 1.7+ |
 | portal | None | Yes | 1.9+ |
-| rain | None | No | 1.9+ |
-| smoke | None | Yes | 1.9+ |
+| rain | None | No | 1.7+ |
+| smoke | None | Yes | 1.7+ |
 | sneeze | None | Yes | 1.14+ |
-| spell | None | No | 1.9+ |
+| spell | None | No | 1.7+ |
 | spit | None | Yes | 1.11+ |
-| splash | None | No | 1.9+ |
+| splash | None | No | 1.7+ |
 | squid_ink | None | Yes | 1.13+ |
 | sweep_attack | None | No | 1.9+ |
 | totem_of_undying | None | Yes | 1.11+ |
-| underwater | None | No | 1.9+ |
-| witch | None | No | 1.9+ |
+| underwater | None | No | 1.7+ |
+| witch | None | No | 1.7+ |
 
 </details>
 
