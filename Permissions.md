@@ -21,4 +21,5 @@ The permissions for PlayerParticles revolve around players having access to indi
 | playerparticles.reload | Grants permission to use `/pp reload`. | Admins |
 | playerparticles.reset.others | Grants permission to use `/pp reset [player]`. | Admins |
 | playerparticles.override | Grants permission to use `/ppo`. | Admins |
+| playerparticles.worldguard.bypass | Allows bypassing WorldGuard region restrictions, if enabled | Trusted users |
 
