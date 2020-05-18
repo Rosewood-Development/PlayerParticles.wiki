@@ -10,11 +10,6 @@ If you require additional support for the plugin you weren't able to find throug
 
 ### Download / Installation
 
-You can acquire a copy of the plugin jar file through any of these three resource pages:
-* [Spigot](https://www.spigotmc.org/resources/playerparticles.40261/)
-* [Songoda Marketplace](https://songoda.com/marketplace/product/32)
-* [Dev Bukkit](https://dev.bukkit.org/projects/playerparticles)
-
-Alternatively, you can compile the plugin yourself. More information can be found in the project README.md.
+You can acquire a copy of the plugin jar file through the plugin page on [Spigot](https://www.spigotmc.org/resources/playerparticles.40261/). Alternatively, you can compile the plugin yourself. More information can be found in the project README.md.
 
 To install the plugin, simply put it in your server's `/plugins` folder. There are no dependencies required. After starting your server with the plugin installed, a plugin folder will be created at `/plugins/PlayerParticles` that contains all the configuration and data for the plugin.
