@@ -1,5 +1,3 @@
-> ### 🛠️ Hey! The wiki is still under construction. It's going to take a little while to get everything finished up. Please check back later.
-
 # Welcome
 
 Welcome to the PlayerParticles wiki! PlayerParticles is a Spigot plugin that is used for spawning particles around players and blocks. This wiki will cover all aspects of the plugin including installation, usage, and API functionality. You can quickly find information you are looking for by using the links in the sidebar.
