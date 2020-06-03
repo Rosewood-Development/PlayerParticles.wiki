@@ -9,6 +9,6 @@
 
 ## API Usage
 * [Getting Started](https://github.com/Esophose/PlayerParticles/wiki/API-Getting-Started)
-* [Objects](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
-* [API Methods](https://github.com/Esophose/PlayerParticles/wiki/API-Methods)
+* [Javadoc](https://github.com/Esophose/PlayerParticles/wiki/Javadoc)
+* [Object Descriptions](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
 * [Custom Styles](https://github.com/Esophose/PlayerParticles/wiki/API-Custom-Styles)
