@@ -18,7 +18,7 @@ There are two sub-sections within the config.yml file: mysql-settings, and gui-i
 
 ### preset_groups.yml
 
-Information about preset groups can be found [here](https://github.com/Esophose/PlayerParticles/wiki/Preset-Groups).
+Information about preset groups can be found in the comments at the top of the preset_groups.yml file located in the plugins/PlayerParticles folder.
 
 ### Effect/Style Settings
 
