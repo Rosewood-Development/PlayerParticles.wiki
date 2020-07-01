@@ -69,6 +69,6 @@ You will need to add `softdepend: [PlayerParticles]` or `depend: [PlayerParticle
 
 ## Usage
 For details on how to use the API, the following pages are available:
-* [Objects](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
-* [API Methods](https://github.com/Esophose/PlayerParticles/wiki/API-Methods)
+* [Javadoc](https://github.com/Esophose/PlayerParticles/wiki/Javadoc)
+* [Object Descriptions](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
 * [Custom Styles](https://github.com/Esophose/PlayerParticles/wiki/API-Custom-Styles)
