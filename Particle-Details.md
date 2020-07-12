@@ -15,6 +15,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | --- | --- | --- | --- |
 | ambient_entity_effect | Color | No | 1.7+ |
 | angry_villager | None | No | 1.7+ |
+| ash | None | No | 1.16+ |
 | barrier | None | No | 1.8+ |
 | block | Block Material | No | 1.7+ |
 | bubble | None | Yes | 1.7+ |
@@ -24,6 +25,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | campfire_signal_smoke | None | Yes | 1.14+ |
 | cloud | None | Yes | 1.7+ |
 | composter | None | No | 1.14+ |
+| crimson_spore | None | No | 1.16+ |
 | crit | None | Yes | 1.7+ |
 | current_down | None | No | 1.13+ |
 | damage_indicator | None | Yes | 1.9+ |
@@ -31,6 +33,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | dragon_breath | None | Yes | 1.9+ |
 | dripping_honey | None | No | 1.15+ |
 | dripping_lava | None | No | 1.7+ |
+| dripping_obsidian_tear | None | No | 1.16+ |
 | dripping_water | None | No | 1.7+ |
 | dust | Color | No | 1.7+ |
 | elder_guardian | None | No | 1.8+ (disabled by default) |
@@ -44,6 +47,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | falling_honey | None | No | 1.15+ |
 | falling_lava | None | No | 1.7+ |
 | falling_nectar | None | No | 1.15+ |
+| falling_obsidian_tear | None | No | 1.16+ |
 | falling_water | None | No | 1.7+ |
 | firework | None | Yes | 1.7+ |
 | fishing | None | Yes | 1.7+ |
@@ -58,6 +62,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | item_snowball | None | No | 1.7+ |
 | landing_honey | None | No | 1.15+ |
 | landing_lava | None | No | 1.7+ |
+| landing_obsidian_tear | None | No | 1.16+ |
 | large_smoke | None | Yes | 1.7+ |
 | lava | None | No | 1.7+ |
 | mycelium | None | No | 1.7+ |
@@ -66,8 +71,11 @@ Not all effects are created equal. Some effects support applying data, such as a
 | poof | None | Yes | 1.7+ |
 | portal | None | Yes | 1.9+ |
 | rain | None | No | 1.7+ |
+| reverse_portal | None | Yes | 1.16+ |
 | smoke | None | Yes | 1.7+ |
 | sneeze | None | Yes | 1.14+ |
+| soul | None | Yes | 1.16+ |
+| soul_fire_flame | None | Yes | 1.16+ |
 | spell | None | No | 1.7+ |
 | spit | None | Yes | 1.11+ |
 | splash | None | No | 1.7+ |
@@ -75,6 +83,8 @@ Not all effects are created equal. Some effects support applying data, such as a
 | sweep_attack | None | No | 1.9+ |
 | totem_of_undying | None | Yes | 1.11+ |
 | underwater | None | No | 1.7+ |
+| warped_spore | None | No | 1.16+ |
+| white_ash | None | No | 1.16+ |
 | witch | None | No | 1.7+ |
 
 </details>
