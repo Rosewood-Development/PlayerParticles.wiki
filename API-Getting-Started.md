@@ -52,7 +52,7 @@ public class Example extends JavaPlugin {
 
     @Override
     public void onEnable() {
-        if (Bukkit.isPluginEnabled("PlayerParticles")) {
+        if (Bukkit.getPluginManager().isPluginEnabled("PlayerParticles")) {
             this.ppAPI = PlayerParticlesAPI.getInstance();
         }
 
