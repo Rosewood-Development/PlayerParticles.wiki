@@ -35,6 +35,7 @@ dependencies {
         <groupId>dev.esophose</groupId>
         <artifactId>playerparticles</artifactId>
         <version>$VERSION$</version>
+    <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
