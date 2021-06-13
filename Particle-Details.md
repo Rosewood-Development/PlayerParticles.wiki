@@ -97,7 +97,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | sweep_attack | None | No | 1.9+ |
 | totem_of_undying | None | Yes | 1.11+ |
 | underwater | None | No | 1.7+ |
-| vibration | Vibration | No | 1.17+ |
+| vibration | Vibration | No | 1.17+ (disabled by default) |
 | warped_spore | None | No | 1.16+ |
 | wax_off | None | Yes | 1.17+ |
 | wax_on | None | Yes | 1.17+ |
