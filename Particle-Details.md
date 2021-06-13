@@ -107,6 +107,7 @@ The style component is used to determine what shape the particles will spawn in.
 | chains | No | Yes | No |
 | companion | No | Yes | No |
 | cube | No | Yes | No |
+| death | Yes | No | No |
 | feet | No | Yes | No |
 | halo | No | Yes | No |
 | hurt | Yes | No | No |
@@ -124,6 +125,7 @@ The style component is used to determine what shape the particles will spawn in.
 | spin | No | Yes | No |
 | spiral | No | Yes | No |
 | swords | Yes | No | No |
+| teleport | Yes | No | No |
 | thick | No | Yes | No |
 | twins | No | Yes | No |
 | vortex | No | Yes | No |
