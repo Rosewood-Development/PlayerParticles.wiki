@@ -31,27 +31,36 @@ Not all effects are created equal. Some effects support applying data, such as a
 | damage_indicator | None | Yes | 1.9+ |
 | dolphin | None | No | 1.13+ |
 | dragon_breath | None | Yes | 1.9+ |
+| dripping_dripstone_lava | None | No | 1.17+ |
+| dripping_dripstone_water | None | No | 1.17+ |
 | dripping_honey | None | No | 1.15+ |
 | dripping_lava | None | No | 1.7+ |
 | dripping_obsidian_tear | None | No | 1.16+ |
 | dripping_water | None | No | 1.7+ |
 | dust | Color | No | 1.7+ |
+| dust_color_transition | Color Transition | No | 1.17+ |
 | elder_guardian | None | No | 1.8+ (disabled by default) |
+| electric_spark | None | Yes | 1.17+ |
 | enchant | None | Yes | 1.7+ |
 | enchanted_hit | None | Yes | 1.7+ |
 | end_rod | None | Yes | 1.9+ |
 | entity_effect | Color | No | 1.7+ |
 | explosion | None | No | 1.7+ |
 | explosion_emitter | None | No | 1.7+ |
+| falling_dripstone_lava | None | No | 1.17+ |
+| falling_dripstone_water | None | No | 1.17+ |
 | falling_dust | Block Material | No | 1.10+ |
 | falling_honey | None | No | 1.15+ |
 | falling_lava | None | No | 1.7+ |
 | falling_nectar | None | No | 1.15+ |
 | falling_obsidian_tear | None | No | 1.16+ |
+| falling_spore_blossom | None | No | 1.17+ |
 | falling_water | None | No | 1.7+ |
 | firework | None | Yes | 1.7+ |
 | fishing | None | Yes | 1.7+ |
 | flame | None | Yes | 1.7+ |
+| glow | None | No | 1.17+ |
+| glow_squid_ink | None | Yes | 1.17+ |
 | flash | None | No | 1.14+ (disabled by default) |
 | footstep | None | No | 1.7-1.12 |
 | happy_villager | None | No | 1.7+ |
@@ -65,6 +74,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | landing_obsidian_tear | None | No | 1.16+ |
 | large_smoke | None | Yes | 1.7+ |
 | lava | None | No | 1.7+ |
+| light | None | No | 1.17+ |
 | mycelium | None | No | 1.7+ |
 | nautilus | None | Yes | 1.13+ |
 | note | Note Color | No | 1.9+ |
@@ -72,18 +82,25 @@ Not all effects are created equal. Some effects support applying data, such as a
 | portal | None | Yes | 1.9+ |
 | rain | None | No | 1.7+ |
 | reverse_portal | None | Yes | 1.16+ |
+| scrape | None | Yes | 1.17+ |
+| small_flame | None | Yes | 1.17+ |
 | smoke | None | Yes | 1.7+ |
 | sneeze | None | Yes | 1.14+ |
+| snowflake | None | Yes | 1.17+ |
 | soul | None | Yes | 1.16+ |
 | soul_fire_flame | None | Yes | 1.16+ |
 | spell | None | No | 1.7+ |
 | spit | None | Yes | 1.11+ |
 | splash | None | No | 1.7+ |
+| spore_blossom_air | None | No | 1.17+ |
 | squid_ink | None | Yes | 1.13+ |
 | sweep_attack | None | No | 1.9+ |
 | totem_of_undying | None | Yes | 1.11+ |
 | underwater | None | No | 1.7+ |
+| vibration | Vibration | No | 1.17+ |
 | warped_spore | None | No | 1.16+ |
+| wax_off | None | Yes | 1.17+ |
+| wax_on | None | Yes | 1.17+ |
 | white_ash | None | No | 1.16+ |
 | witch | None | No | 1.7+ |
 
