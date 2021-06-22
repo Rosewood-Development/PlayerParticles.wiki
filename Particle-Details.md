@@ -251,3 +251,11 @@ Note: In versions of Minecraft lower than 1.14, the note color calculations were
 #### Item/Block Material Data
 
 Item/Block material data is the material name of either an item or a block, depending on which type is required. An example of a block would be `diamond_block` and an item example would be `golden_apple`.
+
+#### Color Transition Data
+
+This data is identical to Color Data, except you provide two colors instead of just one.
+
+#### Vibration Data
+
+A single number 1 or higher which represents the duration of the vibration.
