@@ -1,14 +1,18 @@
 # Wiki
-[Home](https://github.com/Esophose/PlayerParticles/wiki)
+[Home](https://github.com/Rosewood-Development/PlayerParticles/wiki)
 
 ## General
-* [Configuration](https://github.com/Esophose/PlayerParticles/wiki/Configuration)
-* [Permissions](https://github.com/Esophose/PlayerParticles/wiki/Permissions)
-* [PlaceholderAPI Support](https://github.com/Esophose/PlayerParticles/wiki/PlaceholderAPI-Support)
-* [Particle Details](https://github.com/Esophose/PlayerParticles/wiki/Particle-Details)
+* [Configuration](https://github.com/Rosewood-Development/PlayerParticles/wiki/Configuration)
+* [Permissions](https://github.com/Rosewood-Development/PlayerParticles/wiki/Permissions)
+* [PlaceholderAPI Support](https://github.com/Rosewood-Development/PlayerParticles/wiki/PlaceholderAPI-Support)
+* [Particle Details](https://github.com/Rosewood-Development/PlayerParticles/wiki/Particle-Details)
 
 ## API Usage
-* [Getting Started](https://github.com/Esophose/PlayerParticles/wiki/API-Getting-Started)
-* [Javadoc](https://github.com/Esophose/PlayerParticles/wiki/Javadoc)
-* [Object Descriptions](https://github.com/Esophose/PlayerParticles/wiki/API-Objects)
-* [Custom Styles](https://github.com/Esophose/PlayerParticles/wiki/API-Custom-Styles)
+* [Getting Started](https://github.com/Rosewood-Development/PlayerParticles/wiki/API-Getting-Started)
+* [Javadoc](https://github.com/Rosewood-Development/PlayerParticles/wiki/Javadoc)
+* [Object Descriptions](https://github.com/Rosewood-Development/PlayerParticles/wiki/API-Objects)
+* [Custom Styles](https://github.com/Rosewood-Development/PlayerParticles/wiki/API-Custom-Styles)
+
+## Support
+**[Join our Discord Server!](https://discord.gg/MgUsTBK)**
+
