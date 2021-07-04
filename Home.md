@@ -4,7 +4,7 @@ Welcome to the PlayerParticles wiki! PlayerParticles is a Spigot plugin that is 
 
 ### Support
 
-If you require additional support for the plugin you weren't able to find through the Wiki, you can contact me through Discord preferably through my server ([Invite](https://discordapp.com/invite/MgUsTBK)) or by sending me a DM to Nicole#0001. 
+If you require additional support for the plugin you weren't able to find through the Wiki, you can contact me through Discord preferably through our server ([Invite](https://discordapp.com/invite/MgUsTBK)) or by sending me a DM to Nicole#0001. 
 
 ### Download / Installation
 
