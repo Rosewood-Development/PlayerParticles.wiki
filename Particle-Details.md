@@ -16,8 +16,9 @@ Not all effects are created equal. Some effects support applying data, such as a
 | ambient_entity_effect | Color | No | 1.7+ |
 | angry_villager | None | No | 1.7+ |
 | ash | None | No | 1.16+ |
-| barrier | None | No | 1.8+ |
+| barrier | None | No | 1.8-1.17 |
 | block | Block Material | No | 1.7+ |
+| block_marker | Block Material | No | 1.18+ |
 | bubble | None | Yes | 1.7+ |
 | bubble_column_up | None | Yes | 1.13+ |
 | bubble_pop | None | Yes | 1.13+ |
@@ -74,7 +75,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | landing_obsidian_tear | None | No | 1.16+ |
 | large_smoke | None | Yes | 1.7+ |
 | lava | None | No | 1.7+ |
-| light | None | No | 1.17+ |
+| light | None | No | 1.17 only |
 | mycelium | None | No | 1.7+ |
 | nautilus | None | Yes | 1.13+ |
 | note | Note Color | No | 1.9+ |
