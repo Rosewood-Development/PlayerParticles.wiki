@@ -4,14 +4,14 @@ PlayerParticles contains an API for manipulating a player's particles. This API 
 ## Setup
 I recommend that you use either Gradle or Maven to include the dependency for PlayerParticles in your project. Do not shade the entire plugin into your jar, it should only be added as an implementation. An alternative to using a dependency manager is to download the jar and reference it within your IDE manually.
 
-Replace `$VERSION$` with the version of the plugin you are using. Versions 7.0 and newer are available.
+Replace `$VERSION$` with the version of the plugin you are using. Versions 8.0 and newer are available.
 
 ### Gradle
 
 ```groovy
 repositories {
     maven { 
-        url = 'https://repo.codemc.org/repository/maven-public/' 
+        url = 'https://repo.rosewooddev.io/repository/public/' 
     }
 }
 
