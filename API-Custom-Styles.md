@@ -68,7 +68,7 @@ If you want users to be able to change the name of the style, you can pass the c
 
 ## Registering the style
 ```java
-public void ExamplePlugin extends JavaPlugin implements Listener {
+public class ExamplePlugin extends JavaPlugin implements Listener {
     private static final ParticleStyle EXAMPLE_STYLE = new ExampleParticleStyle();
 
     @Override
