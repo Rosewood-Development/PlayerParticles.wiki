@@ -25,7 +25,7 @@ dependencies {
 ```xml
 <repositories>
     <repository>
-        <id>codemc-repo</id>
+        <id>rwd-repo</id>
         <url>https://repo.rosewooddev.io/repository/public/</url>
     </repository>
 </repositories>
