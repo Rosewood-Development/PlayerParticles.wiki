@@ -11,7 +11,7 @@ Replace `$VERSION$` with the version of the plugin you are using. Versions 8.0 a
 ```groovy
 repositories {
     maven { 
-        url = 'https://repo.rosewooddev.io/repository/public/' 
+        url = 'https://repo.rosewooddev.io/repository/public/'
     }
 }
 
@@ -26,7 +26,7 @@ dependencies {
 <repositories>
     <repository>
         <id>codemc-repo</id>
-        <url>https://repo.codemc.org/repository/maven-public/</url>
+        <url>https://repo.rosewooddev.io/repository/public/</url>
     </repository>
 </repositories>
 
