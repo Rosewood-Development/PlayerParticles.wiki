@@ -24,6 +24,7 @@ Not all effects are created equal. Some effects support applying data, such as a
 | bubble_pop | None | Yes | 1.13+ |
 | campfire_cosy_smoke | None | Yes | 1.14+ |
 | campfire_signal_smoke | None | Yes | 1.14+ |
+| cherry_leaves | None | No | 1.20+ |
 | cloud | None | Yes | 1.7+ |
 | composter | None | No | 1.14+ |
 | crimson_spore | None | No | 1.16+ |
