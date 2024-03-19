@@ -130,7 +130,7 @@ The style component is used to determine what shape the particles will spawn in.
 | feet | No | Yes | No |
 | halo | No | Yes | No |
 | hurt | Yes | No | No |
-| invocation | No | Yes | No |
+| invocation | No | Yes | Yes |
 | move | Yes | No | No |
 | normal | No | Yes | No |
 | orbit | No | Yes | No |
