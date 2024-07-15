@@ -41,6 +41,9 @@ Not all effects are created equal. Some effects support applying data, such as a
 | dripping_water | None | No | 1.7+ |
 | dust | Color | No | 1.7+ |
 | dust_color_transition | Color Transition | No | 1.17+ |
+| dust_pillar | Block Material | ? | 1.20.5+ |
+| dust_plume | None | ? | 1.20.5+ |
+| egg_crack | None | ? | 1.20.5+ |
 | elder_guardian | None | No | 1.8+ (disabled by default) |
 | electric_spark | None | Yes | 1.17+ |
 | enchant | None | Yes | 1.7+ |
@@ -61,14 +64,19 @@ Not all effects are created equal. Some effects support applying data, such as a
 | firework | None | Yes | 1.7+ |
 | fishing | None | Yes | 1.7+ |
 | flame | None | Yes | 1.7+ |
-| glow | None | No | 1.17+ |
-| glow_squid_ink | None | Yes | 1.17+ |
 | flash | None | No | 1.14+ (disabled by default) |
 | footstep | None | No | 1.7-1.12 |
+| glow | None | No | 1.17+ |
+| glow_squid_ink | None | Yes | 1.17+ |
+| gust | None | ? | 1.20.5+ |
+| gust_emitter_large | None | ? | 1.20.5+ |
+| gust_emitter_small | None | ? | 1.20.5+ |
 | happy_villager | None | No | 1.7+ |
 | heart | None | No | 1.7+ |
+| infested | None | ? | 1.20.5+ |
 | instant_effect | None | No | 1.7+ |
 | item | Item Material | No | 1.7+ |
+| item_cobweb | None | ? | 1.20.5+ |
 | item_slime | None | No | 1.7+ |
 | item_snowball | None | No | 1.7+ |
 | landing_honey | None | No | 1.15+ |
@@ -80,15 +88,23 @@ Not all effects are created equal. Some effects support applying data, such as a
 | mycelium | None | No | 1.7+ |
 | nautilus | None | Yes | 1.13+ |
 | note | Note Color | No | 1.9+ |
+| ominous_spawning | None | ? | 1.20.5+ |
 | poof | None | Yes | 1.7+ |
 | portal | None | Yes | 1.9+ |
+| raid_omen | None | ? | 1.20.5+ |
 | rain | None | No | 1.7+ |
 | reverse_portal | None | Yes | 1.16+ |
 | scrape | None | Yes | 1.17+ |
+| sculk_charge | None | ? | 1.19+ |
+| sculk_charge_pop | None | ? | 1.19+ |
+| sculk_soul | None | ? | 1.19+ |
+| shriek | None | ? | 1.19+ |
 | small_flame | None | Yes | 1.17+ |
+| small_gust | None | ? | 1.20.5+ |
 | smoke | None | Yes | 1.7+ |
 | sneeze | None | Yes | 1.14+ |
 | snowflake | None | Yes | 1.17+ |
+| sonic_boom | None | ? | 1.19+ |
 | soul | None | Yes | 1.16+ |
 | soul_fire_flame | None | Yes | 1.16+ |
 | spell | None | No | 1.7+ |
@@ -98,6 +114,9 @@ Not all effects are created equal. Some effects support applying data, such as a
 | squid_ink | None | Yes | 1.13+ |
 | sweep_attack | None | No | 1.9+ |
 | totem_of_undying | None | Yes | 1.11+ |
+| trial_omen | None | ? | 1.20.5+ |
+| trial_spawner_detection | None | ? | 1.20.5+ |
+| trial_spawner_detection_ominous | None | ? | 1.20.5+ |
 | underwater | None | No | 1.7+ |
 | vibration | Vibration | No | 1.17+ (disabled by default) |
 | warped_spore | None | No | 1.16+ |
